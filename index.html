@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#141414">
+    <meta name="description" content="Découvrez une sélection de films et de séries à regarder.">
+    <title>Netflix — Films et séries</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navigation" aria-label="Navigation principale">
+            <a class="brand" href="#" aria-label="Netflix, accueil">NETFLIX</a>
+
+            <ul class="navigation-links">
+                <li><button class="nav-link is-active" type="button" data-filter="all">Accueil</button></li>
+                <li><button class="nav-link" type="button" data-filter="series">Séries</button></li>
+                <li><button class="nav-link" type="button" data-filter="films">Films</button></li>
+                <li><button class="nav-link" type="button" data-filter="my-list">Ma liste</button></li>
+            </ul>
+
+            <div class="navigation-tools">
+                <label class="search-box">
+                    <span class="visually-hidden">Rechercher un film ou une série</span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                    <input id="search-input" type="search" placeholder="Titres, genres..." autocomplete="off">
+                </label>
+                <span class="profile-avatar" aria-label="Profil">N</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" alt="" fetchpriority="high">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p class="eyebrow"><span class="brand-mark">N</span> SÉRIE ORIGINALE</p>
+                <h1 id="hero-title">LE DERNIER<br>ROYAUME</h1>
+                <p class="hero-description">Dans un monde où les royaumes s'affrontent, un guerrier doit choisir entre sa loyauté et son destin.</p>
+                <div class="hero-actions">
+                    <button class="button button-light" type="button" data-play="Le Dernier Royaume">
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"></path></svg>
+                        Lecture
+                    </button>
+                    <button class="button button-muted" type="button" data-info="Le Dernier Royaume" data-description="Dans un monde où les royaumes s'affrontent, un guerrier doit choisir entre sa loyauté et son destin.">
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5m0-8h.01"></path></svg>
+                        Plus d'informations
+                    </button>
+                </div>
+            </div>
+            <span class="age-rating" aria-label="Déconseillé aux moins de 12 ans">12+</span>
+        </section>
+
+        <section class="catalog" aria-label="Catalogue">
+            <div class="catalog-heading">
+                <h2 id="catalog-title">Tendances du moment</h2>
+                <p id="results-message" class="results-message" aria-live="polite"></p>
+            </div>
+
+            <section class="film-row" aria-labelledby="popular-title" data-row="popular">
+                <h2 id="popular-title">Populaires sur Netflix</h2>
+                <div class="film-container">
+                    <article class="film-card" data-id="horizon" data-type="films" data-title="Horizon sauvage" data-description="Une exploratrice part à la recherche d'une cité oubliée, au cœur d'une nature indomptable.">
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Montagnes au bord d'un lac" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">FILM · AVENTURE</span><h3>Horizon sauvage</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Horizon sauvage à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Horizon sauvage" data-description="Une exploratrice part à la recherche d'une cité oubliée, au cœur d'une nature indomptable." aria-label="Informations sur Horizon sauvage">i</button><button class="icon-button play-card" type="button" data-play="Horizon sauvage" aria-label="Lire Horizon sauvage">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="silence" data-type="series" data-title="Le silence des pins" data-description="Dans un village isolé, une disparition réveille les secrets enfouis de toute une communauté.">
+                        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Forêt dense plongée dans la brume" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">SÉRIE · MYSTÈRE</span><h3>Le silence des pins</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Le silence des pins à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Le silence des pins" data-description="Dans un village isolé, une disparition réveille les secrets enfouis de toute une communauté." aria-label="Informations sur Le silence des pins">i</button><button class="icon-button play-card" type="button" data-play="Le silence des pins" aria-label="Lire Le silence des pins">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="minuit" data-type="films" data-title="Minuit à Paris" data-description="Une rencontre inattendue transforme une nuit parisienne en aventure inoubliable.">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Paris au coucher du soleil" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">FILM · DRAME</span><h3>Minuit à Paris</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Minuit à Paris à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Minuit à Paris" data-description="Une rencontre inattendue transforme une nuit parisienne en aventure inoubliable." aria-label="Informations sur Minuit à Paris">i</button><button class="icon-button play-card" type="button" data-play="Minuit à Paris" aria-label="Lire Minuit à Paris">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="ocean" data-type="series" data-title="Au-delà des vagues" data-description="Une équipe de scientifiques explore les mystères des profondeurs océaniques.">
+                        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Vagues de l'océan" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">SÉRIE · DOCUMENTAIRE</span><h3>Au-delà des vagues</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Au-delà des vagues à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Au-delà des vagues" data-description="Une équipe de scientifiques explore les mystères des profondeurs océaniques." aria-label="Informations sur Au-delà des vagues">i</button><button class="icon-button play-card" type="button" data-play="Au-delà des vagues" aria-label="Lire Au-delà des vagues">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="sommets" data-type="films" data-title="Les derniers sommets" data-description="Deux alpinistes se lancent un défi qui changera leur vie à jamais.">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Cimes enneigées sous un ciel bleu" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">FILM · AVENTURE</span><h3>Les derniers sommets</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Les derniers sommets à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Les derniers sommets" data-description="Deux alpinistes se lancent un défi qui changera leur vie à jamais." aria-label="Informations sur Les derniers sommets">i</button><button class="icon-button play-card" type="button" data-play="Les derniers sommets" aria-label="Lire Les derniers sommets">▶</button></div></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="film-row" aria-labelledby="series-title" data-row="series">
+                <h2 id="series-title">Séries à découvrir</h2>
+                <div class="film-container">
+                    <article class="film-card" data-id="royaume" data-type="series" data-title="Le dernier royaume" data-description="Un guerrier partagé entre deux mondes lutte pour reprendre la terre de ses ancêtres.">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Paysage montagneux dramatique" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">SÉRIE · HISTORIQUE</span><h3>Le dernier royaume</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Le dernier royaume à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Le dernier royaume" data-description="Un guerrier partagé entre deux mondes lutte pour reprendre la terre de ses ancêtres." aria-label="Informations sur Le dernier royaume">i</button><button class="icon-button play-card" type="button" data-play="Le dernier royaume" aria-label="Lire Le dernier royaume">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="lumiere" data-type="series" data-title="La dernière lumière" data-description="Après une panne mondiale, une famille cherche un refuge et des réponses.">
+                        <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Ciel étoilé au-dessus d'un paysage" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">SÉRIE · SCIENCE-FICTION</span><h3>La dernière lumière</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter La dernière lumière à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="La dernière lumière" data-description="Après une panne mondiale, une famille cherche un refuge et des réponses." aria-label="Informations sur La dernière lumière">i</button><button class="icon-button play-card" type="button" data-play="La dernière lumière" aria-label="Lire La dernière lumière">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="rivage" data-type="series" data-title="Le dernier rivage" data-description="Sur une île battue par les vents, un retour inattendu bouleverse un petit port.">
+                        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Océan et plage sauvage" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">SÉRIE · DRAME</span><h3>Le dernier rivage</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Le dernier rivage à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Le dernier rivage" data-description="Sur une île battue par les vents, un retour inattendu bouleverse un petit port." aria-label="Informations sur Le dernier rivage">i</button><button class="icon-button play-card" type="button" data-play="Le dernier rivage" aria-label="Lire Le dernier rivage">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="route" data-type="films" data-title="La route du nord" data-description="Un voyage à travers les grands espaces devient une quête de réconciliation.">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Route traversant un paysage montagneux" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">FILM · VOYAGE</span><h3>La route du nord</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter La route du nord à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="La route du nord" data-description="Un voyage à travers les grands espaces devient une quête de réconciliation." aria-label="Informations sur La route du nord">i</button><button class="icon-button play-card" type="button" data-play="La route du nord" aria-label="Lire La route du nord">▶</button></div></div>
+                    </article>
+                    <article class="film-card" data-id="jardin" data-type="films" data-title="Le jardin secret" data-description="Une jeune femme découvre un lieu oublié qui va réunir toute sa famille.">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=650&amp;q=80" alt="Sentier dans une forêt verdoyante" loading="lazy">
+                        <div class="card-overlay"><span class="card-kicker">FILM · FAMILLE</span><h3>Le jardin secret</h3><div class="card-actions"><button class="icon-button list-toggle" type="button" aria-label="Ajouter Le jardin secret à Ma liste" aria-pressed="false">＋</button><button class="icon-button" type="button" data-info="Le jardin secret" data-description="Une jeune femme découvre un lieu oublié qui va réunir toute sa famille." aria-label="Informations sur Le jardin secret">i</button><button class="icon-button play-card" type="button" data-play="Le jardin secret" aria-label="Lire Le jardin secret">▶</button></div></div>
+                    </article>
+                </div>
+            </section>
+
+            <p class="empty-state" id="empty-state" hidden>Aucun titre ne correspond à votre recherche.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Cette page est un projet de démonstration front-end. Elle n'est pas affiliée à Netflix.</p>
+    </footer>
+
+    <dialog class="details-dialog" id="details-dialog" aria-labelledby="dialog-title">
+        <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+        <p class="eyebrow" id="dialog-eyebrow">NETFLIX</p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <button class="button button-light dialog-play" type="button" data-play="">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"></path></svg>
+            Lecture
+        </button>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
